@@ -1,0 +1,4 @@
+git init
+echo "Task 1: Git basics" > index.txt
+git add .
+git commit -m "Initial commit on main"
